@@ -1,0 +1,9 @@
+# node modules and build assets
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.DS_Store
+.cache
+.parcel-cache

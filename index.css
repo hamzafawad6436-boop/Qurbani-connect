@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Amiri", Georgia, serif;
+  
+  --color-islamic-green-50: #f0f7f4;
+  --color-islamic-green-100: #d6eae1;
+  --color-islamic-green-600: #1b664d;
+  --color-islamic-green-700: #144f3b;
+  --color-islamic-green-800: #0f3a2b;
+  --color-islamic-green-900: #0a271d;
+  
+  --color-islamic-gold-50: #fdfaf2;
+  --color-islamic-gold-100: #f6ebd0;
+  --color-islamic-gold-500: #cca53d;
+  --color-islamic-gold-600: #b38e2e;
+  --color-islamic-gold-700: #937322;
+}
+
+@layer base {
+  body {
+    background-color: #f4f7f5;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom Islamic geometric pattern style */
+.islamic-pattern {
+  background-color: #144f3b;
+  background-image: radial-gradient(rgba(204, 165, 61, 0.1) 1px, transparent 0),
+                    radial-gradient(rgba(204, 165, 61, 0.1) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+.islamic-pattern-light {
+  background-color: #fcfbf7;
+  background-image: radial-gradient(rgba(20, 79, 59, 0.04) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 79, 59, 0.1);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 79, 59, 0.2);
+}

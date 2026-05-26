@@ -1,0 +1,6 @@
+{
+  "name": "Qurbani Connect",
+  "description": "Eid-ul-Adha Qurbani partner matching mobile app for forming groups to share a cow or camel. Match by location, budget, and distance.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
